@@ -1,11 +1,55 @@
 {
  "source": "한국부동산원 청약홈 (공공데이터포털 오픈API)",
- "generated": "2026-12-18 06:48",
- "asOf": "2026-12-18",
- "horizon": "2027-03-18",
+ "generated": "2026-12-24 12:30",
+ "asOf": "2026-12-24",
+ "horizon": "2027-03-24",
  "kinds": [
   "APT",
   "무순위·잔여세대"
  ],
- "regions": {}
+ "regions": {
+  "동대문구": [
+   {
+    "name": "장안 솔렌시아 아파트",
+    "kind": "APT",
+    "detail": "민영",
+    "addr": "서울특별시 동대문구 장안동 330.-6,10번지",
+    "households": 39,
+    "notice": "2026-12-21",
+    "begin": "2026-12-31",
+    "end": "2027-01-06",
+    "award": "2027-01-12",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+    "status": "예정"
+   }
+  ],
+  "영등포구": [
+   {
+    "name": "해링턴 플레이스 문래",
+    "kind": "무순위·잔여세대",
+    "detail": "무순위",
+    "addr": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+    "households": 128,
+    "notice": "2026-12-23",
+    "begin": "2026-12-28",
+    "end": "2026-12-28",
+    "award": "2027-01-04",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
+    "status": "예정"
+   },
+   {
+    "name": "영등포자이 디그니티(조합원 취소분)",
+    "kind": "APT",
+    "detail": "민영",
+    "addr": "서울특별시 영등포구 양평동1가 265-1 일원",
+    "households": 4,
+    "notice": "2026-12-23",
+    "begin": "2027-01-04",
+    "end": "2027-01-06",
+    "award": "2027-01-12",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+    "status": "예정"
+   }
+  ]
+ }
 }
