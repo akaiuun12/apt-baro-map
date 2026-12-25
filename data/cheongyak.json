@@ -1,8 +1,8 @@
 {
  "source": "한국부동산원 청약홈 (공공데이터포털 오픈API)",
- "generated": "2026-12-24 12:30",
- "asOf": "2026-12-24",
- "horizon": "2027-03-24",
+ "generated": "2026-12-25 07:45",
+ "asOf": "2026-12-25",
+ "horizon": "2027-03-25",
  "kinds": [
   "APT",
   "무순위·잔여세대"
@@ -20,6 +20,51 @@
     "end": "2027-01-06",
     "award": "2027-01-12",
     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+    "status": "예정"
+   }
+  ],
+  "동작구": [
+   {
+    "name": "동작 보라매역 프리센트",
+    "kind": "무순위·잔여세대",
+    "detail": "불법행위 재공급",
+    "addr": "서울특별시 동작구 신대방동 377-1",
+    "households": 2,
+    "notice": "2026-12-24",
+    "begin": "2026-12-29",
+    "end": "2026-12-30",
+    "award": "2027-01-05",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+    "status": "예정"
+   }
+  ],
+  "서대문구": [
+   {
+    "name": "서대문포레스트힐 중앙하이츠",
+    "kind": "APT",
+    "detail": "민영",
+    "addr": "서울특별시 서대문구 홍은동 322-1 일원",
+    "households": 77,
+    "notice": "2026-12-24",
+    "begin": "2027-01-04",
+    "end": "2027-01-07",
+    "award": "2027-01-13",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+    "status": "예정"
+   }
+  ],
+  "서초구": [
+   {
+    "name": "디에이치 반포124",
+    "kind": "APT",
+    "detail": "민영",
+    "addr": "서울특별시 서초구 반포동 810번지 일대",
+    "households": 1801,
+    "notice": "2026-12-24",
+    "begin": "2027-01-04",
+    "end": "2027-01-07",
+    "award": "2027-01-13",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
     "status": "예정"
    }
   ],
