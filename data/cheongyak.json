@@ -1,8 +1,8 @@
 {
  "source": "한국부동산원 청약홈 (공공데이터포털 오픈API)",
- "generated": "2026-12-25 07:45",
- "asOf": "2026-12-25",
- "horizon": "2027-03-25",
+ "generated": "2026-12-31 13:09",
+ "asOf": "2026-12-31",
+ "horizon": "2027-03-31",
  "kinds": [
   "APT",
   "무순위·잔여세대"
@@ -20,22 +20,7 @@
     "end": "2027-01-06",
     "award": "2027-01-12",
     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
-    "status": "예정"
-   }
-  ],
-  "동작구": [
-   {
-    "name": "동작 보라매역 프리센트",
-    "kind": "무순위·잔여세대",
-    "detail": "불법행위 재공급",
-    "addr": "서울특별시 동작구 신대방동 377-1",
-    "households": 2,
-    "notice": "2026-12-24",
-    "begin": "2026-12-29",
-    "end": "2026-12-30",
-    "award": "2027-01-05",
-    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
-    "status": "예정"
+    "status": "접수중"
    }
   ],
   "서대문구": [
@@ -70,19 +55,6 @@
   ],
   "영등포구": [
    {
-    "name": "해링턴 플레이스 문래",
-    "kind": "무순위·잔여세대",
-    "detail": "무순위",
-    "addr": "서울특별시 영등포구 문래동3가 27-1번지 일원",
-    "households": 128,
-    "notice": "2026-12-23",
-    "begin": "2026-12-28",
-    "end": "2026-12-28",
-    "award": "2027-01-04",
-    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
-    "status": "예정"
-   },
-   {
     "name": "영등포자이 디그니티(조합원 취소분)",
     "kind": "APT",
     "detail": "민영",
@@ -93,6 +65,21 @@
     "end": "2027-01-06",
     "award": "2027-01-12",
     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+    "status": "예정"
+   }
+  ],
+  "중구": [
+   {
+    "name": "청계 노르웨이숲(15차)",
+    "kind": "무순위·잔여세대",
+    "detail": "무순위",
+    "addr": "서울특별시 중구 황학동 1756번지 일원",
+    "households": 10,
+    "notice": "2026-12-28",
+    "begin": "2027-01-04",
+    "end": "2027-01-05",
+    "award": "2027-01-08",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
     "status": "예정"
    }
   ]
